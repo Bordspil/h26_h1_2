@@ -9,9 +9,9 @@ Rúlletta er veðmálaleikur fyrir tvo leikmenn þar sem leikmenn nota spilapeni
 - Leikurinn er ætlaður fyrir 2 leikmenn.
 - Hvor leikmaður byrjar með 10 kort og eftirfarandi spilapeninga:
   - 10 spilapeninga að verðmæti 10 hver.
-  - 7 spilapeninga að verðmæti 50 hver.
-  - 5 spilapeninga að verðmæti 100 hver.
-  - 3 spilapeninga að verðmæti 250 hver.
+  - 8 spilapeninga að verðmæti 50 hver.
+  - 6 spilapeninga að verðmæti 100 hver.
+  - 4 spilapeninga að verðmæti 250 hver.
 - Í upphafi leiks fær hvor leikmaður 2 spilapeninga að verðmæti 10 til að leggja fyrstu veðmálin.
 - Í hverri umferð geta báðir leikmenn veðjað á allt að 3 reiti. Hægt er að auka þessi mörk með því að nota kort.
 - Þegar báðir leikmenn hafa lagt inn veðmálin sín ýtir annar leikmaður á hnappinn til að snúa rúlettuhjólinu.
