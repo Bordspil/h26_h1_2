@@ -35,28 +35,28 @@ Rúlletta er veðmálaleikur fyrir tvo leikmenn þar sem leikmenn nota spilapeni
 
 Spilin veita sérstaka eiginleika sem geta haft áhrif á veðmál leikmannsins, peningana hans eða aðgerðir andstæðingsins.
 
-### 1. Fjárfesting (Investment)
+### 1. Fjárfesting
 
 - **Áhrif:** Fyrir hverja 50-virði spilapeninga sem leikmaður á fær hann einn auka spilapening að verðmæti 10.
 - **Hámark:** Hægt er að fá að hámarki 3 auka spilapeninga.
 - **Virkjun:** Virkjast sjálfkrafa þegar kortið er fengið.
 
-### 2. Auka röð (Extra Row)
+### 2. Auka röð
 
 - **Áhrif:** Leyfir leikmanninum að veðja á eina röð til viðbótar í núverandi umferð.
 - **Virkjun:** Leikmaðurinn ákveður hvenær hann virkjar kortið.
 
-### 3. Skemmdarverk (Sabotage)
+### 3. Skemmdarverk
 
 - **Áhrif:** Andstæðingurinn má veðja á einni röð færra í núverandi umferð.
 - **Virkjun:** Leikmaðurinn ákveður hvenær hann virkjar kortið.
 
-### 4. Litaþvingun (Color Restriction)
+### 4. Litaþvingun
 
 - **Áhrif:** Andstæðingurinn má aðeins veðja á eða vinna sér inn peninga með einum lit sem notandi spilsins velur í núverandi umferð.
 - **Virkjun:** Leikmaðurinn ákveður hvenær hann virkjar kortið og velur litinn sem takmörkunin á við um.
 
-### 5. Óheppni (Bad Luck)
+### 5. Óheppni
 
 - **Áhrif:** Leikmaðurinn tapar peningum eftir því hvers virði verðmætasti spilapeningurinn hans er.
 
