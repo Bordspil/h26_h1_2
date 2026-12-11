@@ -14,7 +14,7 @@ Fjölnir Sveinsson, Lev Kramarenko og Lúkas Garpur Auðunsson
 ![Pappírsfrumgerð](https://github.com/Bordspil/h26_h1_2/blob/main/img/blueprint.jpg)
 
 ### Lokið
-![Lokið](ttps://github.com/Bordspil/h26_h1_2/blob/main/img/lokid.jpg)
+![Lokið](https://github.com/Bordspil/h26_h1_2/blob/main/img/lokid.jpg)
 
 ### Lokið að neðanverðu
 ![Lokið að neðanverðu](https://github.com/Bordspil/h26_h1_2/blob/main/img/lokid_undir.jpg)
